@@ -1,4 +1,5 @@
 function parseTags(input) {
+	if (input == null) return [];
 	return input
 		.split(",")
 		.map((tag) => tag.trim())
